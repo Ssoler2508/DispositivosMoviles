@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">CalculadoraNomina</string>
+    <string name="rango_1_desc">Rango 1: con derecho a auxilio de transporte</string>
+    <string name="rango_2_desc">Rango 2: sin auxilio de transporte ni Fondo de Solidaridad</string>
+    <string name="rango_3_desc">Rango 3: aporta al Fondo de Solidaridad Pensional</string>
+    <string name="app_title">Calculadora de Nómina</string>
+    <string name="label_salario_basico">Salario básico mensual</string>
+    <string name="label_horas_diurnas">Horas extra diurnas</string>
+    <string name="label_horas_nocturnas">Horas extra nocturnas</string>
+    <string name="label_dominical">Horas extra en domingo o festivo</string>
+    <string name="label_transporte_empresa">La empresa suministra el transporte</string>
+    <string name="btn_calcular">Calcular</string>
+    <string name="btn_limpiar">Limpiar</string>
+    <string name="error_salario_vacio">Ingrese un salario válido</string>
+    <string name="error_salario_minimo">El salario no puede ser inferior al mínimo ($ 1.750.905)</string>
+    <string name="error_horas_invalidas">Las horas extra deben ser un número mayor o igual a cero</string>
+    <string name="error_horas_max">El total de horas extra no puede superar 48 en el mes</string>
+    <string name="seccion_devengado">Devengado</string>
+    <string name="fila_valor_hora">Valor hora ordinaria</string>
+    <string name="fila_salario_basico">Salario básico</string>
+    <string name="fila_horas_extra">Horas extra</string>
+    <string name="fila_auxilio_transporte">Auxilio de transporte</string>
+    <string name="fila_total">Total</string>
+    <string name="seccion_deducciones">Deducciones</string>
+    <string name="fila_salud">Salud (4%)</string>
+    <string name="fila_pension">Pensión (4%)</string>
+    <string name="fila_fondo_solidaridad">Fondo de Solidaridad Pensional (1%)</string>
+    <string name="seccion_resultado">Resultado</string>
+    <string name="fila_salario_neto">Salario neto a recibir</string>
+</resources>
